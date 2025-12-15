@@ -1,68 +1,60 @@
-\# Security Data Analysis – Authentication Events
+# Security Data Analysis
 
+## Overview
+Security Data Analysis focuses on extracting actionable intelligence from
+security logs, alerts, and telemetry using structured analytical methods.
 
+This project treats cybersecurity as a **data analysis and reasoning problem**,
+not a tool-driven exercise.
 
-\## Overview
+---
 
-This project analyzes authentication event data to identify suspicious
+## Problem Statement
+Security teams collect massive volumes of data but struggle to:
+- Identify meaningful signals
+- Reduce false positives
+- Explain why an alert matters
 
-login behavior using SOC-style exploratory data analysis and visualization.
+This project addresses those challenges.
 
+---
+
+## Core Focus Areas
+- Log and alert analysis
+- Detection validation
+- Trend identification
+- Anomaly discovery
+- Evidence-based conclusions
+
+---
+
+## Analysis Workflow
 
 
 ---
 
-
-
-\## Dataset
-
-Synthetic authentication logs containing timestamps, usernames, IP
-
-addresses, and login outcomes.
-
-
+## Design Principles
+- Analyst-first thinking
+- Explainable results
+- Reproducible analysis
+- Defensive-only scope
 
 ---
 
-
-
-\## Analysis Performed
-
-\- Success vs failure comparison
-
-\- High-risk IP identification
-
-\- Time-based login trend analysis
-
-\- Analyst-style security conclusions
-
-
+## Intended Audience
+- SOC Analysts
+- Detection Engineers
+- Security Data Analysts
+- CS students targeting cybersecurity roles
 
 ---
 
-
-
-\## Tools Used
-
-\- Python
-
-\- Pandas
-
-\- Matplotlib
-
-\- Jupyter Notebook
-
-
+## Limitations
+- Offline datasets
+- Research-oriented
+- No real-time monitoring
 
 ---
 
-
-
-\## Outcome
-
-The project demonstrates how security teams analyze log data to detect
-
-potential brute-force and automated login attacks.
-
-
-
+## License
+MIT License
